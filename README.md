@@ -11,8 +11,7 @@
  * A motion sensor named MPU6050 for tilt and shake interactions
  * Buttons to control pet and function
  * Built in pet
- * Customized PCB design
- * Microcontroller named XIAO ESP-32-C3
+ * Microcontroller named  ESP-32-C3 SUPERMINI
 
    **HOW IT WORKS**
    * SO THE ESP-32 ACTS AS THE BRAIN AND GATHERS DATA FROM DIFFRENT SENSORS AND FROM THE BUTTONS THEN THIS INFO IS PROCESSED TO CONTROL ANIMATION AND MENU NAVIGATION AND STATUS DISPLALYS ON THE OLED SCREEN.
