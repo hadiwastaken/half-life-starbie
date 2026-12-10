@@ -4,7 +4,7 @@
 
 
 
-* basically, this is a digital pet named Starbie and it is inspired by other digital pets also it contain diffrent sensors and components built on pcb bcause i want to learn PCB design and how things work in KICAD thatswhy i made this.
+* basically, this is a digital pet named Starbie and it is inspired by other digital pets also it contain diffrent sensors and components built on perfboard but design is for pcb  bcause i want to learn PCB design and how things work in KICAD thatswhy i made this.
 
 **FEATURES**
  * OLED display for displaying pet
